@@ -4,3 +4,6 @@
 * Developer: [Jhieffer Drake S. Ong]
 * Contributor: [Sherwin L. Carbungco]
 * DevOps: [Felix II M. Ballares]
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).

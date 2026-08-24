@@ -1,13 +1,20 @@
-# Contributing Guidelines
+# Contributing
 
-Thank you for considering contributing to our Node.js Lab!
+Thanks for contributing to this project.
 
-1. Fork this repository to your own account.
+## Setup
 
-2. Create a feature branch (`git checkout -b my-new-feature`).
+1. Fork and clone this repository.
+2. Install dependencies from the project toolchain files.
+3. Run the test suite (or build) before opening a pull request.
 
-3. Commit your changes with clear messages.
+## Pull requests
 
-4. Push your branch to your fork.
+- Keep changes focused and clearly described.
+- Link related issues (for example `Fixes #123`).
+- Include a short test plan.
+- Match existing code style.
 
-5. Open an Upstream Pull Request on the main repository!
+## Conduct
+
+Be respectful and constructive in reviews and discussions.
