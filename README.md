@@ -1,2 +1,6 @@
-# node-collaboration-lab
-A collaborative Node.js lab for 5 team members.
+## Team Roster
+* Maintainer: [Ezekiel P. Rama]
+* QA Lead: [Rafael John S. Paras]
+* Developer: [Jhieffer Drake S. Ong]
+* Contributor: [Sherwin L. Carbungco]
+* DevOps: [Felix II M. Ballares]
